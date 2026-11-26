@@ -1,7 +1,0 @@
-Semana 4: reto el 23-XII, solución el 27-XII. Nivel Medio 196 (7×7) de la app.
-
-RETO (ES): ¿Hacia dónde sale el haz desde el 1? Comenta A, B, C o D. Es el Medio 196 de Beam.
-CHALLENGE (EN): Which way does the beam leave the 1? Comment A, B, C or D. It's Medium 196 in Beam.
-
-SOLUCIÓN (ES): Respuesta: D. Truco: «Sin otra salida». D está entre dos paredes: solo sale hacia el 1 o hacia abajo, así que el haz pasa por ella. Cada casilla necesita una entrada y una salida (menos el 1 y el último número).
-SOLUTION (EN): Answer: D. Trick: "No other way out". D sits between two walls: it only opens to the 1 and downwards, so the beam goes through it. Every cell needs a way in and a way out (except the 1 and the last number).

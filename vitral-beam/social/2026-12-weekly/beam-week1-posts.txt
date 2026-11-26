@@ -1,7 +1,0 @@
-Semana 1: reto el 2-XII, solución el 6-XII. Nivel Fácil 90 (6×6) de la app.
-
-RETO (ES): ¿Hacia dónde sale el haz desde el 1? Comenta A, B o C. Es el Fácil 90 de Beam.
-CHALLENGE (EN): Which way does the beam leave the 1? Comment A, B or C. It's Easy 90 in Beam.
-
-SOLUCIÓN (ES): Respuesta: A. Truco: «Sin otra salida». La esquina A solo tiene dos salidas y una da al 1: el haz tiene que pasar por ella. Cada casilla necesita una entrada y una salida (menos el 1 y el último número).
-SOLUTION (EN): Answer: A. Trick: "No other way out". Corner A has only two ways out, and one of them is the 1: the beam has to go through it. Every cell needs a way in and a way out (except the 1 and the last number).
