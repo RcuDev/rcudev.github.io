@@ -1,0 +1,7 @@
+Semana 2: reto el 9-XII, solución el 13-XII. Nivel Fácil 248 (6×6) de la app.
+
+RETO (ES): ¿Hacia dónde sale el haz desde el 1? Comenta A, B o C. Es el Fácil 248 de Beam.
+CHALLENGE (EN): Which way does the beam leave the 1? Comment A, B or C. It's Easy 248 in Beam.
+
+SOLUCIÓN (ES): Respuesta: C. Truco: «Sin otra salida». Las paredes dejan a C con solo dos salidas y una da al 1: el haz tiene que pasar por ella. Cada casilla necesita una entrada y una salida (menos el 1 y el último número).
+SOLUTION (EN): Answer: C. Trick: "No other way out". The walls leave C only two ways out, and one of them is the 1: the beam has to go through it. Every cell needs a way in and a way out (except the 1 and the last number).

@@ -1,0 +1,7 @@
+Semana 3: reto el 16-XII, solución el 20-XII. Nivel Medio 32 (6×6) de la app.
+
+RETO (ES): ¿Hacia dónde sale el haz desde el 1? Comenta A, B o C. Es el Medio 32 de Beam.
+CHALLENGE (EN): Which way does the beam leave the 1? Comment A, B or C. It's Medium 32 in Beam.
+
+SOLUCIÓN (ES): Respuesta: B. Truco: «Sin otra salida». El borde y la pared dejan a B con solo dos salidas y una da al 1: el haz tiene que pasar por ella. Cada casilla necesita una entrada y una salida (menos el 1 y el último número).
+SOLUTION (EN): Answer: B. Trick: "No other way out". The edge and the wall leave B only two ways out, and one is the 1: the beam has to go through it. Every cell needs a way in and a way out (except the 1 and the last number).
